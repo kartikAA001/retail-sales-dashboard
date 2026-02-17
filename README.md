@@ -59,12 +59,3 @@ Designed as a **portfolio project for entry-level Data Analyst roles**.
 
 ---
 
-## ▶️ How to Use
-1. Open the **Power BI (.pbix) file** to explore the dashboard.  
-2. Run the **Python script** to reproduce cleaned data and summary tables.  
-
----
-
-## 👤 Author
-**Kartikeya Chaudhary**  
-Aspiring Data Analyst | Python • SQL • Power BI
